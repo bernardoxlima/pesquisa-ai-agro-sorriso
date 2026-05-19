@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesquisa AI Agro · Sorriso/MT</title>
+  <meta name="description" content="Briefing executivo: AI no agronegócio de Sorriso/MT. Top 10 oportunidades, mapeamento competitivo, contexto local.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌾%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <div class="mobile-topbar">
+    <button class="mobile-menu-btn" id="mobile-menu-btn">☰ Menu</button>
+    <strong style="font-size: 0.9rem;">AI Agro · Sorriso</strong>
+    <span style="width: 60px;"></span>
+  </div>
+
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-eyebrow">Pesquisa AI Agro</div>
+        <div class="brand-title">Sorriso<span style="color: var(--color-amber); font-style: italic; font-family: var(--font-display); font-weight: 400;">.</span></div>
+        <div class="brand-sub">Briefing estratégico · Maio 2026</div>
+      </div>
+
+      <nav id="sidebar-nav"></nav>
+
+      <div class="sidebar-footer">
+        Sindicato Rural de Sorriso<br>
+        <em>Diogo Damiani, presidente</em><br><br>
+        Prefeitura · <em>Alei Fernandes</em><br><br>
+        <strong>50.096 palavras</strong> de pesquisa<br>
+        <strong>10 oportunidades</strong> rankeadas<br>
+        <strong>57 concorrentes</strong> mapeados
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="content" id="main-content"></div>
+    </main>
+  </div>
+
+  <div class="opp-detail-overlay" id="opp-detail-overlay"></div>
+
+  <!-- docs.js is optional (local dev only). In production, MDs are fetched from GitHub raw. -->
+  <script src="docs.js" onerror="console.log('docs.js not found — fetching from GitHub raw')"></script>
+  <script src="opportunities.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
